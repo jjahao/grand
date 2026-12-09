@@ -7,6 +7,12 @@
    ============================================================ */
 (function () {
   'use strict';
+  // James 12/09：前後台一律隱藏 Shop2000 內建黑色防詐騙彈窗 #sysnote（放在後台 return 之前）
+  try {
+    var hideNote = document.createElement('style'); hideNote.id = 'gp-hide-sysnote';
+    hideNote.textContent = '#sysnote{display:none!important}';
+    (document.head || document.documentElement).appendChild(hideNote);
+  } catch (e) {}
   // 後台大多不套用皮膚，但允許 mem_login_pop.aspx 執行（用來處理登入後的 top-level 導向）
   if (location.pathname.indexOf('/shop2000_prog') === 0 && location.pathname.indexOf('/shop2000_prog/member/mem_login_pop.aspx') !== 0) return; // 後台不套
 
