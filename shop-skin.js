@@ -284,6 +284,8 @@
       '#grand-login-wrap{position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:20px}',
       '#grand-login-wrap.hide{display:none!important}',
       '#grand-login-wrap #div_login{display:block!important;position:relative;z-index:9999;margin:0!important}',
+      /* James 12/09：隱藏 Shop2000 平台內建黑色防詐騙彈窗 #sysnote */
+      '#sysnote{display:none!important}',
       /* ===== 新首頁：乾淨專業大公司風（與商品頁同套） ===== */
       '#grand-landing{background:#fff!important}',
       '.gh-top{background:#232F3E;color:#fff;text-align:center;font-size:12px;padding:7px 12px;letter-spacing:.5px}',
